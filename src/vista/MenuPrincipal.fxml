@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="580" prefWidth="950" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.MenuPrincipalController">
+   <top>
+      <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="15.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
+         </padding>
+         <children>
+            <Label fx:id="lblUsuario" text="Usuario" />
+            <Button mnemonicParsing="false" onAction="#onCerrarSesion" text="Cerrar sesión" />
+         </children>
+      </HBox>
+   </top>
+   <left>
+      <VBox prefHeight="200.0" prefWidth="210.0" spacing="10.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets top="20.0" />
+         </padding>
+         <children>
+            <Button fx:id="btnPacientes" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onAbrirPacientes" text="Pacientes" />
+            <Button fx:id="btnCitas" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onAbrirCitas" text="Citas" />
+            <Button fx:id="btnWorklist" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onAbrirWorklist" text="Worklist" />
+            <Button fx:id="btnSalas" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onAbrirSalas" text="Salas y pruebas" />
+            <Button fx:id="btnUsuarios" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onAbrirUsuarios" text="Usuarios" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <StackPane fx:id="panelContenido" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="lblBienvenida" text="Bienvenido a RadioAgenda" />
+         </children>
+      </StackPane>
+   </center>
+</BorderPane>
